@@ -1,10 +1,17 @@
 # LinkedIn Intelligence – signierte Updates
 
-## Aktuelle Version: 2.9.6 (04.11.2026)
+## Aktuelle Version: 2.10.0 (10.12.2026)
 
-- [Programmarchiv V2.9.6](./LinkedIn-Intelligence-V2.9.6.zip)
+- [Programmarchiv V2.10.0](./LinkedIn-Intelligence-V2.10.0.zip)
 - [Signiertes Versionsmanifest](./latest.json)
 - [Release-Signatur](./latest.sig)
+- [Release-Hinweise und Rückfallverfahren](./RELEASE-2.10.md)
+
+### V2.10.0 – Website & Activity Intelligence
+- Mehrere unabhängige Website-Profile, Google Search Console und Bing Webmaster Tools, lokale Nutzungsstatistik, automatische Abrufe und Importoptionen.
+- Erweiterte LinkedIn-Aktivitäts- und Reichweitenanalyse; automatische Abrufe und dedizierter Excel-Eingangsordner optional.
+- Alle persönlichen Daten und Zugangsdaten bleiben lokal. Keine voreingestellten persönlichen Domains.
+- 27 automatisierte Tests sowie HTTP-, Installations-, Signatur- und Rückfalltests bestanden. Live-API- und Windows-Tests stehen aus.
 
 ### V2.9.6 – Reichweitenstatistiken und Auto-Update
 - Die persönlichen AggregateAnalytics-XLSX enthalten bis zu 50 TOP-Beiträge mit Impressionen; diese werden nun vollständig importiert und über LinkedIn-Beitragskennungen zugeordnet.

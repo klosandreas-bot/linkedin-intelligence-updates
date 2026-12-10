@@ -1,7 +1,7 @@
 {
-  "version": "2.9.6",
-  "archive": "LinkedIn-Intelligence-V2.9.6.zip",
-  "sha256": "5e9f102090e815dae85147b4191dbc48703033de3c7a72ceb32dd884172b6f4b",
+  "version": "2.10.0",
+  "archive": "LinkedIn-Intelligence-V2.10.0.zip",
+  "sha256": "3a91d27151b3f3e2a8f7dffc7bb178329c3b4db243ad2c3bcec8c266aeeb8f8a",
   "files": [
     "advisory.py",
     "analytics.py",

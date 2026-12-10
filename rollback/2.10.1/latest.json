@@ -1,0 +1,19 @@
+{
+  "version": "2.10.1",
+  "archive": "LinkedIn-Intelligence-V2.10.1.zip",
+  "sha256": "46ba5912cf9d9ec37b7286727b4a476646ad8e7054e0b50fab608ea67c838789",
+  "files": [
+    "advisory.py",
+    "analytics.py",
+    "cli.py",
+    "ingest.py",
+    "linkedin_api.py",
+    "privacy/index.html",
+    "server.py",
+    "static/app.js",
+    "static/index.html",
+    "static/style.css",
+    "storage.py",
+    "updater.py"
+  ]
+}
